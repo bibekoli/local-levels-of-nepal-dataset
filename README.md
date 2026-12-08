@@ -70,7 +70,8 @@ ___
   "name": "Pokhara",
   "nepali_name": "पोखरा",
   "district_id": 1,
-  "local_level_type_id": 1
+  "local_level_type_id": 1,
+  "ward_count": 33
 }
 ```
 
